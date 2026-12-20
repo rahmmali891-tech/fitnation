@@ -1,0 +1,6 @@
+{
+  "name": "FitNation Gym",
+  "description": "Nidaamka Dhammeystiran ee Maamulka FitNation Gym — Xubnaha, Xisaabaadka, Maaliyadda, Shaqaalaha, Suuqgeynta, Sahayda, Jimicsiga, QR Code iyo Cuntooyinka Caafimaadka leh.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
